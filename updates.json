@@ -93,6 +93,10 @@
         {
           "version": "0.17.1",
           "update_link": "https://gf-ntiedt.github.io/tabpilot/xpi/tabpilot-0.17.1.xpi"
+        },
+        {
+          "version": "0.18.0",
+          "update_link": "https://gf-ntiedt.github.io/tabpilot/xpi/tabpilot-0.18.0.xpi"
         }
       ]
     }
